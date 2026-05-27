@@ -1,0 +1,13 @@
+# Jekyll config for the Gomi public site.
+# GitHub Pages auto-detects this and runs Jekyll without any further setup.
+title: Gomi (ゴミわける)
+description: A Japanese garbage-sorting calendar.
+theme: jekyll-theme-minimal
+
+# Hide the "View on GitHub" banner that the minimal theme adds by default —
+# this site is just legal pages, not a project landing page.
+show_downloads: false
+
+# Don't list the auto-index — we point users at /privacy directly.
+exclude:
+  - README.md
